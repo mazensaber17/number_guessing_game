@@ -4,7 +4,7 @@
 PSQL="psql --username=freecodecamp --dbname=number_guess -q -t --no-align -c"
 
 echo "Enter your username:"
-read -r USERNAME
+read USERNAME
 
 USER_INFO=$($PSQL "SELECT games_played, best_game FROM users WHERE username='$USERNAME'")
 
